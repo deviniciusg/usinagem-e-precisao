@@ -1,0 +1,13 @@
+# Logs e arquivos do sistema
+.DS_Store
+Thumbs.db
+*.log
+
+# Backups e temporários
+*.tmp
+*.bak
+*~
+
+# Editores
+.vscode/
+.idea/
