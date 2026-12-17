@@ -1017,96 +1017,9 @@ button, input, textarea, select {
   line-height: 1.5;
 }
 
-/* Miniatura de troca de fotos dentro de cada aba de serviço */
-.capability-thumbs {
-  position: relative;
-  z-index: 2;
-  display: flex;
-  align-items: center;
-  gap: 0.55rem;
-  margin-top: 0.9rem;
-  flex-wrap: wrap;
-}
-
-.capability-thumb {
-  width: 56px;
-  height: 42px;
-  border-radius: var(--radius-sm);
-  overflow: hidden;
-  border: 2px solid rgba(255, 255, 255, 0.25);
-  padding: 0;
-  background: none;
-  cursor: pointer;
-  opacity: 0.72;
-  transition: opacity var(--transition-fast), border-color var(--transition-fast), transform var(--transition-fast);
-}
-
-.capability-thumb img {
-  width: 100%;
-  height: 100%;
-  object-fit: cover;
-}
-
-.capability-thumb:hover {
-  opacity: 1;
-  transform: translateY(-2px);
-}
-
-.capability-thumb.active {
-  opacity: 1;
-  border-color: var(--accent-cyan);
-  box-shadow: 0 0 0 2px rgba(56, 189, 248, 0.3);
-}
-
 /* ==========================================================================
-   GALERIA INDUSTRIAL COM FILTROS & LIGHTBOX (DMG MORI / Usinagil)
+   GALERIA INDUSTRIAL COM LIGHTBOX (DMG MORI / Usinagil)
    ========================================================================== */
-.gallery-filters {
-  display: flex;
-  justify-content: center;
-  flex-wrap: wrap;
-  gap: 0.65rem;
-  margin-bottom: 2.25rem;
-}
-
-.gallery-filter-btn {
-  display: inline-flex;
-  align-items: center;
-  gap: 0.5rem;
-  padding: 0.6rem 1.2rem;
-  border-radius: var(--radius-full);
-  background-color: rgba(255, 255, 255, 0.05);
-  border: 1px solid rgba(255, 255, 255, 0.14);
-  color: #CBD5E1;
-  font-family: var(--font-heading);
-  font-size: 0.9rem;
-  font-weight: 600;
-  cursor: pointer;
-  transition: all var(--transition-fast);
-}
-
-.gallery-filter-btn:hover {
-  background-color: rgba(255, 255, 255, 0.12);
-  color: #FFFFFF;
-  border-color: rgba(255, 255, 255, 0.3);
-}
-
-.gallery-filter-btn.active {
-  background-color: var(--primary);
-  border-color: var(--primary);
-  color: #FFFFFF;
-  box-shadow: 0 6px 20px rgba(0, 48, 207, 0.45);
-}
-
-.gallery-filter-count {
-  font-family: var(--font-mono);
-  font-size: 0.72rem;
-  padding: 0.1rem 0.45rem;
-  border-radius: var(--radius-full);
-  background-color: rgba(255, 255, 255, 0.14);
-  color: inherit;
-}
-
 .gallery-grid {
   display: grid;
   grid-template-columns: repeat(4, 1fr);
@@ -1115,17 +1028,13 @@ button, input, textarea, select {
 
 .gallery-card {
   position: relative;
-  height: 300px;
+  height: 330px;
   border-radius: var(--radius-lg);
   overflow: hidden;
   border: 1px solid rgba(255, 255, 255, 0.12);
   cursor: pointer;
   transition: transform var(--transition-normal), box-shadow var(--transition-normal), border-color var(--transition-normal);
   background-color: var(--secondary-elevated);
-}
-
-.gallery-card.is-hidden {
-  display: none;
 }
 
 .gallery-card:hover {

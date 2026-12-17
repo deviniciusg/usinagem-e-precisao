@@ -9,11 +9,9 @@ const CONTACT_EMAIL = 'gerenciavgfmoura@gmail.com';
 document.addEventListener('DOMContentLoaded', () => {
   initNavbar();
   initServiceTabs();
-  initCapabilityThumbs();
   initServicePreselect();
   initRfqForm();
   initQuoteModal();
-  initGalleryFilters();
   initLightbox();
   initFaqAccordion();
   initScrollReveal();
@@ -99,30 +97,6 @@ function initServiceTabs() {
     trigger.addEventListener('click', () => {
       const targetId = trigger.getAttribute('data-select-tab');
       if (targetId) activateServiceTab(targetId);
-    });
-  });
-}
-
-/* ==========================================================================
-   2B. MINIATURAS DE FOTOS DENTRO DE CADA ABA DE SERVIÇO
-   ========================================================================== */
-function initCapabilityThumbs() {
-  const thumbGroups = document.querySelectorAll('.capability-thumbs');
-  thumbGroups.forEach(group => {
-    const visualPanel = group.closest('.capability-visual');
-    const mainImg = visualPanel?.querySelector('.capability-visual-img');
-    const thumbs = group.querySelectorAll('.capability-thumb');
-
-    if (!mainImg) return;
-
-    thumbs.forEach(thumb => {
-      thumb.addEventListener('click', () => {
-        const nextSrc = thumb.getAttribute('data-src');
-        if (!nextSrc) return;
-        mainImg.src = nextSrc;
-        thumbs.forEach(t => t.classList.remove('active'));
-        thumb.classList.add('active');
-      });
     });
   });
 }
@@ -293,33 +267,8 @@ function initQuoteModal() {
 }
 
 /* ==========================================================================
-   6. FILTROS & LIGHTBOX DA GALERIA POR CATEGORIA
+   6. LIGHTBOX DA GALERIA
    ========================================================================== */
-function initGalleryFilters() {
-  const filterButtons = document.querySelectorAll('.gallery-filter-btn');
-  const cards = document.querySelectorAll('.gallery-card[data-category]');
-
-  if (filterButtons.length === 0) return;
-
-  filterButtons.forEach(btn => {
-    btn.addEventListener('click', () => {
-      const filter = btn.getAttribute('data-filter');
-
-      filterButtons.forEach(b => {
-        const active = b === btn;
-        b.classList.toggle('active', active);
-        b.setAttribute('aria-pressed', String(active));
-      });
-
-      cards.forEach(card => {
-        const cat = card.getAttribute('data-category');
-        const show = filter === 'all' || cat === filter;
-        card.classList.toggle('is-hidden', !show);
-      });
-    });
-  });
-}
-
 function initLightbox() {
   const lightbox = document.getElementById('lightbox-modal');
   const imgEl = document.getElementById('lightbox-img');
