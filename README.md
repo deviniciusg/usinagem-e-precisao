@@ -8,6 +8,7 @@ Website institucional da **Usinagem e Precisão**, empresa com mais de 25 anos d
 
 - **Usinagem**
 - **Torneamento Convencional**
+- **Torno CNC**
 - **Fresa (Fresagem)**
 - **Solda**
 

@@ -619,6 +619,10 @@ button, input, textarea, select {
   color: #94A3B8;
 }
 
+.hero-pillar:last-child:nth-child(odd) {
+  grid-column: 1 / -1;
+}
+
 .hero-quote-note {
   display: flex;
   align-items: center;
@@ -758,8 +762,8 @@ button, input, textarea, select {
    ========================================================================== */
 .services-overview-grid {
   display: grid;
-  grid-template-columns: repeat(4, 1fr);
-  gap: 1.25rem;
+  grid-template-columns: repeat(5, 1fr);
+  gap: 1rem;
   margin-bottom: 3rem;
 }
 
@@ -767,7 +771,7 @@ button, input, textarea, select {
   background-color: var(--bg-card);
   border: 1px solid var(--border-light);
   border-radius: var(--radius-lg);
-  padding: 1.5rem;
+  padding: 1.35rem;
   display: flex;
   flex-direction: column;
   justify-content: space-between;
@@ -1022,8 +1026,8 @@ button, input, textarea, select {
    ========================================================================== */
 .gallery-grid {
   display: grid;
-  grid-template-columns: repeat(4, 1fr);
-  gap: 1.25rem;
+  grid-template-columns: repeat(5, 1fr);
+  gap: 1rem;
 }
 
 .gallery-card {
@@ -1839,7 +1843,11 @@ button, input, textarea, select {
     width: 100%;
   }
 
-  .hero-quote-note {
+  .hero-pillar:last-child:nth-child(odd) {
+  grid-column: 1 / -1;
+}
+
+.hero-quote-note {
     flex-direction: column;
     align-items: flex-start;
   }
