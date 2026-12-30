@@ -619,10 +619,6 @@ button, input, textarea, select {
   color: #94A3B8;
 }
 
-.hero-pillar:last-child:nth-child(odd) {
-  grid-column: 1 / -1;
-}
-
 .hero-quote-note {
   display: flex;
   align-items: center;
@@ -762,19 +758,19 @@ button, input, textarea, select {
    ========================================================================== */
 .services-overview-grid {
   display: grid;
-  grid-template-columns: repeat(5, 1fr);
-  gap: 1rem;
-  margin-bottom: 3rem;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 1.25rem;
+  margin-bottom: 2.5rem;
 }
 
 .service-quick-card {
   background-color: var(--bg-card);
   border: 1px solid var(--border-light);
   border-radius: var(--radius-lg);
-  padding: 1.35rem;
+  overflow: hidden;
+  padding: 0;
   display: flex;
   flex-direction: column;
-  justify-content: space-between;
   transition: all var(--transition-normal);
   cursor: pointer;
   text-align: left;
@@ -783,58 +779,94 @@ button, input, textarea, select {
 .service-quick-card:hover,
 .service-quick-card.active {
   border-color: var(--primary);
-  box-shadow: var(--shadow-md);
-  transform: translateY(-3px);
+  box-shadow: var(--shadow-lg);
+  transform: translateY(-4px);
 }
 
 .service-quick-card.active {
   background: linear-gradient(180deg, #FFFFFF 0%, #F5F8FF 100%);
-  box-shadow: 0 0 0 1px var(--primary), var(--shadow-md);
+  box-shadow: 0 0 0 2px var(--primary), var(--shadow-lg);
 }
 
-.service-quick-top {
-  display: flex;
-  justify-content: space-between;
-  align-items: center;
-  margin-bottom: 1rem;
+.service-quick-media {
+  position: relative;
+  height: 155px;
+  width: 100%;
+  overflow: hidden;
+  background-color: var(--secondary);
 }
 
-.service-quick-icon {
-  width: 44px;
-  height: 44px;
-  border-radius: var(--radius-md);
-  background-color: var(--primary-subtle);
-  color: var(--primary);
-  display: flex;
-  align-items: center;
-  justify-content: center;
-  transition: background-color var(--transition-fast), color var(--transition-fast);
+.service-quick-media img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  transition: transform 0.6s cubic-bezier(0.16, 1, 0.3, 1);
 }
 
-.service-quick-card.active .service-quick-icon,
-.service-quick-card:hover .service-quick-icon {
-  background-color: var(--primary);
+.service-quick-card:hover .service-quick-media img,
+.service-quick-card.active .service-quick-media img {
+  transform: scale(1.06);
+}
+
+.service-quick-media-overlay {
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(180deg, rgba(9, 17, 36, 0.12) 0%, rgba(9, 17, 36, 0.72) 100%);
+}
+
+.service-quick-pill {
+  position: absolute;
+  top: 0.75rem;
+  left: 0.75rem;
+  font-family: var(--font-mono);
+  font-size: 0.68rem;
+  font-weight: 600;
+  text-transform: uppercase;
+  letter-spacing: 0.05em;
+  padding: 0.22rem 0.55rem;
+  border-radius: var(--radius-sm);
+  background: rgba(9, 17, 36, 0.82);
+  border: 1px solid rgba(255, 255, 255, 0.18);
   color: #FFFFFF;
 }
 
+.service-quick-card.active .service-quick-pill {
+  background: var(--primary);
+  border-color: var(--primary);
+}
+
 .service-quick-index {
+  position: absolute;
+  bottom: 0.65rem;
+  right: 0.8rem;
   font-family: var(--font-mono);
-  font-size: 0.75rem;
+  font-size: 0.78rem;
   font-weight: 600;
-  color: var(--text-light);
+  color: rgba(255, 255, 255, 0.88);
+}
+
+.service-quick-body {
+  padding: 1.2rem 1.25rem 1.3rem;
+  display: flex;
+  flex-direction: column;
+  flex: 1;
 }
 
 .service-quick-title {
   font-family: var(--font-heading);
-  font-size: 1.1rem;
+  font-size: 1.08rem;
   font-weight: 700;
   color: var(--secondary);
-  margin-bottom: 0.45rem;
+  margin-bottom: 0.4rem;
   line-height: 1.25;
 }
 
+.service-quick-card.active .service-quick-title {
+  color: var(--primary);
+}
+
 .service-quick-desc {
-  font-size: 0.85rem;
+  font-size: 0.84rem;
   color: var(--text-muted);
   line-height: 1.5;
 }
@@ -1021,102 +1053,30 @@ button, input, textarea, select {
   line-height: 1.5;
 }
 
-/* ==========================================================================
-   GALERIA INDUSTRIAL COM LIGHTBOX (DMG MORI / Usinagil)
-   ========================================================================== */
-.gallery-grid {
-  display: grid;
-  grid-template-columns: repeat(5, 1fr);
-  gap: 1rem;
-}
-
-.gallery-card {
-  position: relative;
-  height: 330px;
-  border-radius: var(--radius-lg);
-  overflow: hidden;
-  border: 1px solid rgba(255, 255, 255, 0.12);
-  cursor: pointer;
-  transition: transform var(--transition-normal), box-shadow var(--transition-normal), border-color var(--transition-normal);
-  background-color: var(--secondary-elevated);
-}
-
-.gallery-card:hover {
-  transform: translateY(-6px);
-  box-shadow: var(--shadow-xl);
-  border-color: var(--accent-cyan);
-}
-
-.gallery-card img {
-  width: 100%;
-  height: 100%;
-  object-fit: cover;
-  transition: transform 0.6s cubic-bezier(0.16, 1, 0.3, 1);
-}
-
-.gallery-card:hover img {
-  transform: scale(1.07);
-}
-
-.gallery-card-overlay {
+.capability-zoom-btn {
   position: absolute;
-  inset: 0;
-  background: linear-gradient(180deg, rgba(9, 17, 36, 0.05) 35%, rgba(9, 17, 36, 0.92) 100%);
-  display: flex;
-  flex-direction: column;
-  justify-content: flex-end;
-  padding: 1.35rem;
-  color: #FFFFFF;
-}
-
-.gallery-zoom-hint {
-  position: absolute;
-  top: 0.9rem;
-  right: 0.9rem;
-  width: 34px;
-  height: 34px;
-  border-radius: 50%;
-  background: rgba(9, 17, 36, 0.72);
-  border: 1px solid rgba(255, 255, 255, 0.2);
-  color: #FFFFFF;
-  display: flex;
+  top: 1.15rem;
+  right: 1.15rem;
+  z-index: 3;
+  display: inline-flex;
   align-items: center;
-  justify-content: center;
-  opacity: 0.85;
-  transition: transform var(--transition-fast), background-color var(--transition-fast);
-}
-
-.gallery-card:hover .gallery-zoom-hint {
-  transform: scale(1.1);
-  background-color: var(--primary);
-}
-
-.gallery-tag {
-  align-self: flex-start;
-  font-family: var(--font-mono);
-  font-size: 0.68rem;
-  font-weight: 600;
-  text-transform: uppercase;
-  background-color: var(--primary);
+  gap: 0.45rem;
+  padding: 0.45rem 0.85rem;
+  border-radius: var(--radius-full);
+  background: rgba(9, 17, 36, 0.78);
+  backdrop-filter: blur(8px);
+  border: 1px solid rgba(255, 255, 255, 0.22);
   color: #FFFFFF;
-  padding: 0.22rem 0.55rem;
-  border-radius: var(--radius-sm);
-  margin-bottom: 0.5rem;
-  letter-spacing: 0.04em;
+  font-size: 0.78rem;
+  font-weight: 600;
+  cursor: pointer;
+  transition: background-color var(--transition-fast), transform var(--transition-fast);
 }
 
-.gallery-title {
-  font-family: var(--font-heading);
-  font-size: 1.15rem;
-  font-weight: 700;
-  line-height: 1.25;
-  margin-bottom: 0.25rem;
-}
-
-.gallery-desc {
-  font-size: 0.82rem;
-  color: #CBD5E1;
-  line-height: 1.45;
+.capability-zoom-btn:hover {
+  background-color: var(--primary);
+  border-color: var(--primary);
+  transform: scale(1.04);
 }
 
 /* ==========================================================================
@@ -1762,8 +1722,7 @@ button, input, textarea, select {
   }
 
   .authority-grid,
-  .services-overview-grid,
-  .gallery-grid {
+  .services-overview-grid {
     grid-template-columns: repeat(2, 1fr);
   }
 
@@ -1843,11 +1802,7 @@ button, input, textarea, select {
     width: 100%;
   }
 
-  .hero-pillar:last-child:nth-child(odd) {
-  grid-column: 1 / -1;
-}
-
-.hero-quote-note {
+  .hero-quote-note {
     flex-direction: column;
     align-items: flex-start;
   }
@@ -1897,7 +1852,6 @@ button, input, textarea, select {
   .hero-pillars-grid,
   .authority-grid,
   .services-overview-grid,
-  .gallery-grid,
   .steps-grid,
   .form-row,
   .rfq-submit-group,

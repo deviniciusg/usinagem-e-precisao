@@ -278,21 +278,21 @@ function initLightbox() {
   const ctaBtn = document.getElementById('lightbox-cta');
   const prevBtn = document.getElementById('lightbox-prev');
   const nextBtn = document.getElementById('lightbox-next');
-  const allCards = Array.from(document.querySelectorAll('.gallery-card[data-lightbox-src]'));
+  const allTriggers = Array.from(document.querySelectorAll('[data-lightbox-src]'));
 
   if (!lightbox || !imgEl) return;
 
-  let visibleCards = [];
+  let visibleTriggers = [];
   let currentIndex = 0;
 
   const renderSlide = (index) => {
-    if (visibleCards.length === 0) return;
-    currentIndex = (index + visibleCards.length) % visibleCards.length;
-    const card = visibleCards[currentIndex];
-    imgEl.src = card.getAttribute('data-lightbox-src') || '';
-    imgEl.alt = card.getAttribute('data-lightbox-title') || '';
-    if (titleEl) titleEl.textContent = card.getAttribute('data-lightbox-title') || '';
-    if (descEl) descEl.textContent = card.getAttribute('data-lightbox-desc') || '';
+    if (visibleTriggers.length === 0) return;
+    currentIndex = (index + visibleTriggers.length) % visibleTriggers.length;
+    const item = visibleTriggers[currentIndex];
+    imgEl.src = item.getAttribute('data-lightbox-src') || '';
+    imgEl.alt = item.getAttribute('data-lightbox-title') || '';
+    if (titleEl) titleEl.textContent = item.getAttribute('data-lightbox-title') || '';
+    if (descEl) descEl.textContent = item.getAttribute('data-lightbox-desc') || '';
   };
 
   const closeLightbox = () => {
@@ -300,10 +300,10 @@ function initLightbox() {
     document.body.style.overflow = '';
   };
 
-  allCards.forEach(card => {
-    card.addEventListener('click', () => {
-      visibleCards = allCards.filter(c => !c.classList.contains('is-hidden'));
-      const idx = visibleCards.indexOf(card);
+  allTriggers.forEach(item => {
+    item.addEventListener('click', () => {
+      visibleTriggers = allTriggers;
+      const idx = visibleTriggers.indexOf(item);
       renderSlide(idx >= 0 ? idx : 0);
       lightbox.classList.add('active');
       document.body.style.overflow = 'hidden';

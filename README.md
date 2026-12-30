@@ -4,12 +4,11 @@ Website institucional da **Usinagem e Precisão**, empresa com mais de 25 anos d
 
 ---
 
-## ⚙️ Serviços Oferecidos
+## ⚙️ Serviços e Processos
 
-- **Usinagem**
-- **Torneamento Convencional**
-- **Torno CNC**
-- **Fresa (Fresagem)**
+- **Torneamento Convencional** *(processo de usinagem)*
+- **Torno CNC** *(processo de usinagem)*
+- **Fresa / Fresagem** *(processo de usinagem)*
 - **Solda**
 
 > Todos os serviços são realizados mediante **solicitação de orçamento sob consulta** (sem tabela fixa de preços no site).
