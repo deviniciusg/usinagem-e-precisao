@@ -17,9 +17,8 @@ Website institucional da **Usinagem e Precisão**, empresa com mais de 25 anos d
 
 ## 📍 Localização & Contato Oficial
 
-- **Endereço:** Avenida Londrina, nº 306, Distrito Industrial, Sinop - MT (CEP: 78557-509)
-- **Google Maps:** https://maps.app.goo.gl/Jh5jYF7PWngg2ZMo9
-- **Telefone / WhatsApp:** [+55 66 9645-5493](https://wa.me/5566996455493)
+- **Endereço:** Avenida José Donato, nº 381, Loteamento Menino Jesus, Sinop - MT
+- **Telefone / WhatsApp:** [(66) 99645-5493](https://wa.me/5566996455493)
 - **E-mail:** [gerenciavgfmoura@gmail.com](mailto:gerenciavgfmoura@gmail.com)
 
 ---
