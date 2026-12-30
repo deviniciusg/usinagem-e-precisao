@@ -1,6 +1,8 @@
-# Usinagem e Precisão • Sinop - MT
+# Tornearia Usinagem Precisão • Sinop - MT
 
-Website institucional da **Usinagem e Precisão**, empresa com mais de 25 anos de experiência em serviços de usinagem, torno, fresa e solda, localizada em Sinop - Mato Grosso.
+Website institucional da **Tornearia Usinagem Precisão**, empresa especializada em **usinagem e manutenção industrial**, com mais de 25 anos de experiência em tornearia (torno convencional e torno CNC), fresagem, soldagem e fabricação de peças sob medida para empresas de diversos segmentos em Sinop e região - Mato Grosso.
+
+> *Tornearia Usinagem Precisão — qualidade e precisão para o seu negócio.*
 
 ---
 
