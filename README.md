@@ -18,6 +18,7 @@ Website institucional da **Usinagem e Precisão**, empresa com mais de 25 anos d
 ## 📍 Localização & Contato Oficial
 
 - **Endereço:** Avenida José Donato, nº 381, Loteamento Menino Jesus, Sinop - MT
+- **Google Maps:** https://maps.app.goo.gl/9siLtndguTwwqNnx8
 - **Telefone / WhatsApp:** [(66) 99645-5493](https://wa.me/5566996455493)
 - **E-mail:** [gerenciavgfmoura@gmail.com](mailto:gerenciavgfmoura@gmail.com)
 
